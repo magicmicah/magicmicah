@@ -1,24 +1,17 @@
-- 👋 Hi, I’m @magicmicah
-- 👀 I’m interested in 
-  - Frontend
-  - Backend
-  - Infrastructure
-  - - [Terraform](https://github.com/magicmicah/terraform_things)
-  - Machine learning
-  - Open source in general.
-- 🌱 I’m currently learning
-  - Dotnet C#
-  - Game Dev
-  - Javascript
-  - Python
-- 💞️ I’m looking to collaborate on
-  - Anything. I'm eager to stay active in projects, however I can. 
-- 📫 How to reach me
-  - [🐦 - Twitter](https://twitter.com/magicmicah85)
-  - [🧑‍💻 Linkedin](https://www.linkedin.com/in/micah-magruder-706b29180/)
-  - [Lobste.rs](https://lobste.rs/) - I'd really love an invite if anyone can send me one. :) 
+# Hi, I’m Micah Magruder.
 
-<!---
-magicmicah/magicmicah is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build web applications, automate infrastructure, and write about the decisions behind my work.
+
+My projects span Ruby on Rails, PostgreSQL, deployment automation, and creative AI tools. I enjoy connecting application development with the systems that keep software running.
+
+I’m interested in engineering and leadership opportunities where I can take ownership of problems, contribute thoughtful technical decisions, and help a team move work forward.
+
+Some of what I’ve been building:
+
+- **[My personal website](https://micahmagruder.com)** — A Rails application and an ongoing exploration of publishing, integrations, and deployment.
+- **[Infrastructure experiments](https://github.com/magicmicah/terraform_things)** — Exploring infrastructure as code with Terraform.
+- **[An AI comic generator](https://micahmagruder.com/posts/11-building-a-comic-generator)** — Experimenting with layered image generation and consistency across comic panels.
+
+I share projects, technical lessons, and occasional detours at **[micahmagruder.com](https://micahmagruder.com)**.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/micah-magruder-706b29180/)
